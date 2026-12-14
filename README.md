@@ -219,7 +219,7 @@ Asks for a check right away (1 credit), at most once per 5 minutes; earlier call
 | Parameter | In | Type | Required | Description |
 |---|---|---|---|---|
 | `id` | path | string | ✅ | product_id returned when the product was added |
-| `wait` | query | boolean | — | Answer once the check is done (up to 45 seconds) |
+| `wait` | query | boolean | — | Answer once the check is done (up to 45 seconds). Counts as a history read (600 per hour). |
 
 ### Python example
 
