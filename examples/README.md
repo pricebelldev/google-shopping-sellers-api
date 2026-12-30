@@ -21,4 +21,4 @@ export PRICEBELL_API_KEY="your-api-key"   # https://www.pricebell.dev/signup
 | Node.js | [`nodejs/sellers.mjs`](nodejs/sellers.mjs) |
 | Node.js | [`nodejs/check_sellers.mjs`](nodejs/check_sellers.mjs) |
 
-Questions? Read the [API reference](https://www.pricebell.dev/docs).
+Questions? Read the [API reference](https://www.pricebell.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api).

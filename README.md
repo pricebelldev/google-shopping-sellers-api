@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.pricebell.dev"><img src="images/banner.png" alt="Google Shopping Sellers API by PriceBell" width="100%"></a>
+  <a href="https://www.pricebell.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=google-shopping-sellers-api"><img src="images/banner.png" alt="Google Shopping Sellers API by PriceBell" width="100%"></a>
 </p>
 
 # Google Shopping Sellers API
 
-[![Get API key](https://img.shields.io/badge/PriceBell-Get%20an%20API%20key-111827)](https://www.pricebell.dev/signup) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.pricebell.dev/docs) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Get API key](https://img.shields.io/badge/PriceBell-Get%20an%20API%20key-111827)](https://www.pricebell.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.pricebell.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **PriceBell Google Shopping Sellers API** lists the sellers of a tracked product at its latest check, cheapest first: who sells it new, at what price and struck-through price, with the number of sellers and the median price.
 
@@ -33,7 +33,7 @@ Use it for MAP monitoring, reseller tracking, buy box analysis and competitive p
 
 ## How it works
 
-1. **[Create a PriceBell account](https://www.pricebell.dev/signup)** and copy your API key from [your account](https://www.pricebell.dev/app#api).
+1. **[Create a PriceBell account](https://www.pricebell.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api)** and copy your API key from [your account](https://www.pricebell.dev/app?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api#api).
 2. **Call `https://www.pricebell.dev/api/v1`** with the header `Authorization: Bearer YOUR_API_KEY`.
 3. **Use the result** in your app, or let PriceBell email you when a price moves.
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 The sellers of a tracked product at its latest check, cheapest first: each offer that is the product as sold new (accessories, used, refurbished and rental offers, copies and multipacks are left out by the check), who sells it, its price and struck-through price, and whether your rules for the product leave it out. pinned marks the product you track itself; the others are the same product listed under other titles. An offer through a comparison site (in Europe) has comparison true; its seller is the site's name, or null when the result doesn't name it. sellers_count and median_price count each named seller once and the unnamed ones together as one. Free: nothing is read again, these are the product's last check (checked_at); check_product reads it now.
 
-`GET https://www.pricebell.dev/api/v1/products/{id}/sellers` · **No credit** · [API reference](https://www.pricebell.dev/docs)
+`GET https://www.pricebell.dev/api/v1/products/{id}/sellers` · **No credit** · [API reference](https://www.pricebell.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api)
 
 ### Request parameters
 
@@ -212,7 +212,7 @@ Example response from the API reference, abridged.
 
 Asks for a check right away (1 credit), at most once per 5 minutes; earlier calls return the product unchanged. A paused product has to be resumed first. The check runs in the background; with wait=true the answer waits for it. Read last_error if it didn't go through.
 
-`POST https://www.pricebell.dev/api/v1/products/{id}/check` · **1 credit** · [API reference](https://www.pricebell.dev/docs)
+`POST https://www.pricebell.dev/api/v1/products/{id}/check` · **1 credit** · [API reference](https://www.pricebell.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api)
 
 ### Request parameters
 
@@ -388,11 +388,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-[Create a PriceBell account](https://www.pricebell.dev/signup), copy your API key from [your account](https://www.pricebell.dev/app#api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://www.pricebell.dev/api/v1`. Keys start with `pb_`.
+[Create a PriceBell account](https://www.pricebell.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api), copy your API key from [your account](https://www.pricebell.dev/app?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api#api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://www.pricebell.dev/api/v1`. Keys start with `pb_`.
 
 ### How much does it cost?
 
-`GET /products/{id}/sellers`: No credit, `POST /products/{id}/check`: 1 credit. PriceBell is free for 5 products; a product checked daily in one country uses about 30 credits a month, each alert email costs 1 credit and failed checks are refunded. See [PriceBell pricing](https://www.pricebell.dev/pricing).
+`GET /products/{id}/sellers`: No credit, `POST /products/{id}/check`: 1 credit. PriceBell is free for 5 products; a product checked daily in one country uses about 30 credits a month, each alert email costs 1 credit and failed checks are refunded. See [PriceBell pricing](https://www.pricebell.dev/pricing?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api).
 
 ### Which offers are listed?
 
@@ -441,19 +441,19 @@ Use PriceBell from your own language with a typed client:
 
 ## Support
 
-- 📚 Read the [API reference](https://www.pricebell.dev/docs).
+- 📚 Read the [API reference](https://www.pricebell.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api).
 - ✉️ Write to [contact@pricebell.dev](mailto:contact@pricebell.dev).
-- 🔑 [Get your API key](https://www.pricebell.dev/signup).
+- 🔑 [Get your API key](https://www.pricebell.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=google-shopping-sellers-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.pricebell.dev">
+  <a href="https://www.pricebell.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=google-shopping-sellers-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="PriceBell" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.pricebell.dev">PriceBell</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://www.pricebell.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=google-shopping-sellers-api">PriceBell</a>. Examples are released under the MIT license.</sub>
 </p>
